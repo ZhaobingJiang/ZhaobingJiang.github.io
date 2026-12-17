@@ -3,10 +3,64 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Writings: 金陵大雪咏怀">
+  <meta name="description" content="Writings: 金陵大雪咏怀 (with allusion notes and illustrations)">
   <title>金陵大雪咏怀 | Zhaobing Jiang</title>
   <link rel="stylesheet" href="../assets/css/style.css?v=8">
   <script src="../assets/js/theme.js?v=7"></script>
+  <style id="allusion-style">
+    .poem-allusions { margin-top: 46px; }
+    .poem-allusions h2 {
+      font-size: 22px; font-weight: 600; color: var(--heading-color);
+      text-align: center; margin: 0 0 8px;
+    }
+    .poem-allusions .poem-allusions-intro {
+      text-align: center; text-indent: 0; font-size: 14px; line-height: 1.9;
+      color: var(--muted-color); margin: 0 auto 24px; max-width: 680px;
+    }
+    .poem-allusions .poem-allusions-sheet {
+      text-align: center; text-indent: 0; font-size: 14px; margin: 16px 0 0;
+    }
+    .allusion-grid {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+    .allusion-card {
+      border: 1px solid var(--border-color); border-radius: 10px;
+      background: var(--bg-color); overflow: hidden;
+      display: flex; flex-direction: column;
+    }
+    .allusion-img {
+      display: block; aspect-ratio: 1 / 1; overflow: hidden; background: #0b1a2e;
+    }
+    .allusion-img img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+      transition: transform 0.4s ease;
+    }
+    .allusion-img:hover img { transform: scale(1.035); }
+    .allusion-body { padding: 13px 15px 15px; display: flex; flex-direction: column; gap: 6px; }
+    .allusion-line {
+      font-family: "Songti SC", "STSong", "SimSun", serif;
+      font-size: 16px; font-weight: 600; color: var(--heading-color);
+      line-height: 1.5;
+    }
+    .allusion-line .allusion-num {
+      color: var(--accent-color); font-family: Georgia, serif; margin-right: 4px;
+    }
+    .allusion-source { font-size: 13.5px; font-weight: 600; color: var(--accent-color); }
+    .allusion-quote {
+      margin: 2px 0; padding-left: 10px; border-left: 2px solid var(--border-color);
+      font-family: "KaiTi", "楷体", "STKaiti", serif;
+      font-size: 13.5px; line-height: 1.7; color: var(--text-color);
+    }
+    .allusion-meaning { font-size: 13.5px; line-height: 1.75; color: var(--muted-color); }
+    @media (max-width: 820px) {
+      .allusion-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    }
+    @media (max-width: 520px) {
+      .allusion-grid { grid-template-columns: 1fr; }
+      .poem-allusions { margin-top: 34px; }
+    }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -31,25 +85,209 @@
         <div class="poem-body">
         <div class="poem-headline">金陵大雪咏怀</div>
         <div class="poem-blank"></div>
-        <div class="poem-verse">漠北寒飙卷建康，千林肃杀黯无光。</div>
-        <div class="poem-verse">雄鹰敛翼归云外，百蛰销声隐野塘。</div>
-        <div class="poem-verse">雪压青松枝半偃，霜侵弱柳尽凋伤。</div>
-        <div class="poem-verse">冰河冻合波纹息，落木飘零水渺茫。</div>
-        <div class="poem-verse">创业严冬风凛冽，征程万里气苍凉。</div>
-        <div class="poem-verse">中流稳舵心犹定，骇浪难移意更刚。</div>
-        <div class="poem-verse">信念如磐行愈壮，同袍似铁志昂扬。</div>
-        <div class="poem-verse">回眸十载来时路，此际余甘岁月长。</div>
+        <div class="poem-verse">萧瑟寒飙卷建康，千林摇落黯无光。</div>
+        <div class="poem-verse">霜空鸷鸟归云外，坏户虫声绝野塘。</div>
+        <div class="poem-verse">白鹿贞松枝半偃，江潭弱柳尽凋伤。</div>
+        <div class="poem-verse">冰坚可蹈川流息，叶下洞庭波渺茫。</div>
+        <div class="poem-verse">筚路开山霜雪厉，关山万里气苍凉。</div>
+        <div class="poem-verse">中流砥柱心犹定，骇浪难销百炼刚。</div>
+        <div class="poem-verse">磐石无移心愈固，同袍似铁志昂扬。</div>
+        <div class="poem-verse">十年磨剑来时路，万木春深岁月长。</div>
         <div class="poem-blank"></div>
         <div class="poem-sign">——江召兵2026年12月15日于南京</div>
+        <div class="poem-note">Each of the sixteen lines alludes to one classical source; see the notes below.</div>
         </div>
       </div>
       <div style="max-width: 520px; margin: 24px auto 0;">
-        <a href="../assets/img/poems/jinling-daxue-yonghuai-full.jpg" target="_blank" rel="noopener">
-          <img src="../assets/img/poems/jinling-daxue-yonghuai-web.jpg" alt="《金陵大雪咏怀》诗笺" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 8px; box-shadow: 0 2px 14px rgba(0,0,0,0.18);">
+        <a href="../assets/img/poems/jinling-daxue-yonghuai-yongdian-full.jpg" target="_blank" rel="noopener">
+          <img src="../assets/img/poems/jinling-daxue-yonghuai-yongdian-web.jpg" alt="《金陵大雪咏怀》诗笺（用典版）" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 8px; box-shadow: 0 2px 14px rgba(0,0,0,0.18);">
         </a>
-        <p style="margin: 10px 0 0; text-align: center; font-family: 'KaiTi', '楷体', serif; font-size: 14px; color: var(--muted-color);">《金陵大雪咏怀》诗笺 · <a href="../assets/img/poems/jinling-daxue-yonghuai-full.jpg" target="_blank" rel="noopener">View full image</a></p>
+        <p style="margin: 10px 0 0; text-align: center; font-family: 'KaiTi', '楷体', serif; font-size: 14px; color: var(--muted-color);">《金陵大雪咏怀》诗笺（用典版） · <a href="../assets/img/poems/jinling-daxue-yonghuai-yongdian-full.jpg" target="_blank" rel="noopener">View full image</a></p>
       </div>
-      <p class="poem-pager"><a class="pub-dl" href="../txt/jin-ling-da-xue-yong-huai.txt" download>Download TXT</a></p>
+      <p class="poem-pager"><a class="pub-dl" href="../txt/jin-ling-da-xue-yong-huai.txt" download>Download TXT (with notes)</a></p>
+      <div class="poem-allusions" id="allusions">
+        <h2>Allusion Notes <span class="pub-lang">用典附注</span></h2>
+        <p class="poem-allusions-intro">全诗十六句，每句化用一处经史子集，兼取庾信《哀江南赋》《枯树赋》之萧瑟悲慨。下列出处、引文与寓意，各配写意插画一幅。</p>
+        <p class="poem-allusions-sheet"><a href="../assets/img/poems/jinling-daxue-yonghuai-allusions-sheet.jpg" target="_blank" rel="noopener">查看《用典十六图》总览（原图）</a></p>
+        <div class="allusion-grid">
+        <article class="allusion-card" id="allusion-01">
+          <a class="allusion-img" href="../assets/img/poems/jinling-daxue-yonghuai-allusions/01.jpg" target="_blank" rel="noopener">
+            <img src="../assets/img/poems/jinling-daxue-yonghuai-allusions/01.jpg" alt="《金陵大雪咏怀》用典插画：寒风暴雪中的金陵古城墙与城楼" loading="lazy">
+          </a>
+          <div class="allusion-body">
+            <div class="allusion-line"><span class="allusion-num">1.</span>萧瑟寒飙卷建康</div>
+            <div class="allusion-source">庾信《哀江南赋》</div>
+            <blockquote class="allusion-quote">壮士不还，寒风萧瑟。</blockquote>
+            <div class="allusion-meaning">以“寒风萧瑟”写漠北寒飙卷至金陵，肃杀之气笼罩全城。</div>
+          </div>
+        </article>
+        <article class="allusion-card" id="allusion-02">
+          <a class="allusion-img" href="../assets/img/poems/jinling-daxue-yonghuai-allusions/02.jpg" target="_blank" rel="noopener">
+            <img src="../assets/img/poems/jinling-daxue-yonghuai-allusions/02.jpg" alt="《金陵大雪咏怀》用典插画：冬日寒林中万木摇落、落叶纷飞" loading="lazy">
+          </a>
+          <div class="allusion-body">
+            <div class="allusion-line"><span class="allusion-num">2.</span>千林摇落黯无光</div>
+            <div class="allusion-source">宋玉《九辩》</div>
+            <blockquote class="allusion-quote">萧瑟兮草木摇落而变衰。</blockquote>
+            <div class="allusion-meaning">草木摇落，千林失去颜色。</div>
+          </div>
+        </article>
+        <article class="allusion-card" id="allusion-03">
+          <a class="allusion-img" href="../assets/img/poems/jinling-daxue-yonghuai-allusions/03.jpg" target="_blank" rel="noopener">
+            <img src="../assets/img/poems/jinling-daxue-yonghuai-allusions/03.jpg" alt="《金陵大雪咏怀》用典插画：一只猛禽振翅飞入霜天远云" loading="lazy">
+          </a>
+          <div class="allusion-body">
+            <div class="allusion-line"><span class="allusion-num">3.</span>霜空鸷鸟归云外</div>
+            <div class="allusion-source">屈原《离骚》</div>
+            <blockquote class="allusion-quote">鸷鸟之不群兮，自前世而固然。</blockquote>
+            <div class="allusion-meaning">猛禽敛迹，归入云外，不再盘桓于霜空。</div>
+          </div>
+        </article>
+        <article class="allusion-card" id="allusion-04">
+          <a class="allusion-img" href="../assets/img/poems/jinling-daxue-yonghuai-allusions/04.jpg" target="_blank" rel="noopener">
+            <img src="../assets/img/poems/jinling-daxue-yonghuai-allusions/04.jpg" alt="《金陵大雪咏怀》用典插画：冬日野塘、霜苇与封土的虫穴" loading="lazy">
+          </a>
+          <div class="allusion-body">
+            <div class="allusion-line"><span class="allusion-num">4.</span>坏户虫声绝野塘</div>
+            <div class="allusion-source">《礼记·月令》仲秋之月</div>
+            <blockquote class="allusion-quote">蛰虫坏户。</blockquote>
+            <div class="allusion-meaning">百虫闭户潜藏，野外池塘边虫声断绝。</div>
+          </div>
+        </article>
+        <article class="allusion-card" id="allusion-05">
+          <a class="allusion-img" href="../assets/img/poems/jinling-daxue-yonghuai-allusions/05.jpg" target="_blank" rel="noopener">
+            <img src="../assets/img/poems/jinling-daxue-yonghuai-allusions/05.jpg" alt="《金陵大雪咏怀》用典插画：白雪覆盖的古松下站立着一只白鹿" loading="lazy">
+          </a>
+          <div class="allusion-body">
+            <div class="allusion-line"><span class="allusion-num">5.</span>白鹿贞松枝半偃</div>
+            <div class="allusion-source">庾信《枯树赋》</div>
+            <blockquote class="allusion-quote">白鹿贞松，青牛文梓。</blockquote>
+            <div class="allusion-meaning">“白鹿”指白鹿塞，其地多古松；“贞松”历寒不凋，如今积雪压枝，枝条半偃。</div>
+          </div>
+        </article>
+        <article class="allusion-card" id="allusion-06">
+          <a class="allusion-img" href="../assets/img/poems/jinling-daxue-yonghuai-allusions/06.jpg" target="_blank" rel="noopener">
+            <img src="../assets/img/poems/jinling-daxue-yonghuai-allusions/06.jpg" alt="《金陵大雪咏怀》用典插画：寒江岸边挂霜凋零的垂柳" loading="lazy">
+          </a>
+          <div class="allusion-body">
+            <div class="allusion-line"><span class="allusion-num">6.</span>江潭弱柳尽凋伤</div>
+            <div class="allusion-source">庾信《枯树赋》</div>
+            <blockquote class="allusion-quote">昔年种柳，依依汉南；今看摇落，凄怆江潭。</blockquote>
+            <div class="allusion-meaning">江潭岸边弱柳，枝叶凋残，倍增凄怆。</div>
+          </div>
+        </article>
+        <article class="allusion-card" id="allusion-07">
+          <a class="allusion-img" href="../assets/img/poems/jinling-daxue-yonghuai-allusions/07.jpg" target="_blank" rel="noopener">
+            <img src="../assets/img/poems/jinling-daxue-yonghuai-allusions/07.jpg" alt="《金陵大雪咏怀》用典插画：严冬里冰封凝固的宽阔河面" loading="lazy">
+          </a>
+          <div class="allusion-body">
+            <div class="allusion-line"><span class="allusion-num">7.</span>冰坚可蹈川流息</div>
+            <div class="allusion-source">曹操《步出夏门行·土不同》</div>
+            <blockquote class="allusion-quote">水竭不流，冰坚可蹈。</blockquote>
+            <div class="allusion-meaning">河冰坚冻，川流停止。</div>
+          </div>
+        </article>
+        <article class="allusion-card" id="allusion-08">
+          <a class="allusion-img" href="../assets/img/poems/jinling-daxue-yonghuai-allusions/08.jpg" target="_blank" rel="noopener">
+            <img src="../assets/img/poems/jinling-daxue-yonghuai-allusions/08.jpg" alt="《金陵大雪咏怀》用典插画：洞庭寒波上飘散的枯叶与远处雪岸" loading="lazy">
+          </a>
+          <div class="allusion-body">
+            <div class="allusion-line"><span class="allusion-num">8.</span>叶下洞庭波渺茫</div>
+            <div class="allusion-source">屈原《九歌·湘夫人》</div>
+            <blockquote class="allusion-quote">袅袅兮秋风，洞庭波兮木叶下。</blockquote>
+            <div class="allusion-meaning">木叶飘落洞庭寒波，水天渺茫。</div>
+          </div>
+        </article>
+        <article class="allusion-card" id="allusion-09">
+          <a class="allusion-img" href="../assets/img/poems/jinling-daxue-yonghuai-allusions/09.jpg" target="_blank" rel="noopener">
+            <img src="../assets/img/poems/jinling-daxue-yonghuai-allusions/09.jpg" alt="《金陵大雪咏怀》用典插画：古人在风雪山岭间推着柴车开辟道路" loading="lazy">
+          </a>
+          <div class="allusion-body">
+            <div class="allusion-line"><span class="allusion-num">9.</span>筚路开山霜雪厉</div>
+            <div class="allusion-source">《左传·宣公十二年》</div>
+            <blockquote class="allusion-quote">筚路蓝缕，以启山林。</blockquote>
+            <div class="allusion-meaning">创业如驾柴车、辟山林，又逢霜雪严酷。</div>
+          </div>
+        </article>
+        <article class="allusion-card" id="allusion-10">
+          <a class="allusion-img" href="../assets/img/poems/jinling-daxue-yonghuai-allusions/10.jpg" target="_blank" rel="noopener">
+            <img src="../assets/img/poems/jinling-daxue-yonghuai-allusions/10.jpg" alt="《金陵大雪咏怀》用典插画：万里雪山关隘与蜿蜒其间的长城" loading="lazy">
+          </a>
+          <div class="allusion-body">
+            <div class="allusion-line"><span class="allusion-num">10.</span>关山万里气苍凉</div>
+            <div class="allusion-source">《木兰诗》</div>
+            <blockquote class="allusion-quote">万里赴戎机，关山度若飞。</blockquote>
+            <div class="allusion-meaning">征途万里，关山苍茫，气象悲凉。</div>
+          </div>
+        </article>
+        <article class="allusion-card" id="allusion-11">
+          <a class="allusion-img" href="../assets/img/poems/jinling-daxue-yonghuai-allusions/11.jpg" target="_blank" rel="noopener">
+            <img src="../assets/img/poems/jinling-daxue-yonghuai-allusions/11.jpg" alt="《金陵大雪咏怀》用典插画：激流中央巍然屹立的巨石" loading="lazy">
+          </a>
+          <div class="allusion-body">
+            <div class="allusion-line"><span class="allusion-num">11.</span>中流砥柱心犹定</div>
+            <div class="allusion-source">《晏子春秋·内篇谏下》</div>
+            <blockquote class="allusion-quote">古冶子“以入砥柱之流”。</blockquote>
+            <div class="allusion-meaning">后世凝为成语“中流砥柱”，喻岿然不动、战略定力不改。</div>
+          </div>
+        </article>
+        <article class="allusion-card" id="allusion-12">
+          <a class="allusion-img" href="../assets/img/poems/jinling-daxue-yonghuai-allusions/12.jpg" target="_blank" rel="noopener">
+            <img src="../assets/img/poems/jinling-daxue-yonghuai-allusions/12.jpg" alt="《金陵大雪咏怀》用典插画：惊涛骇浪中直立不折的长剑" loading="lazy">
+          </a>
+          <div class="allusion-body">
+            <div class="allusion-line"><span class="allusion-num">12.</span>骇浪难销百炼刚</div>
+            <div class="allusion-source">刘琨《重赠卢谌》</div>
+            <blockquote class="allusion-quote">何意百炼刚，化为绕指柔。</blockquote>
+            <div class="allusion-meaning">骇浪虽险，难销百炼刚毅。</div>
+          </div>
+        </article>
+        <article class="allusion-card" id="allusion-13">
+          <a class="allusion-img" href="../assets/img/poems/jinling-daxue-yonghuai-allusions/13.jpg" target="_blank" rel="noopener">
+            <img src="../assets/img/poems/jinling-daxue-yonghuai-allusions/13.jpg" alt="《金陵大雪咏怀》用典插画：冬日河畔覆雪的巨大磐石" loading="lazy">
+          </a>
+          <div class="allusion-body">
+            <div class="allusion-line"><span class="allusion-num">13.</span>磐石无移心愈固</div>
+            <div class="allusion-source">汉乐府《孔雀东南飞》</div>
+            <blockquote class="allusion-quote">君当作磐石，妾当作蒲苇。蒲苇纫如丝，磐石无转移。</blockquote>
+            <div class="allusion-meaning">磐石无移，历事愈坚，初心不改。</div>
+          </div>
+        </article>
+        <article class="allusion-card" id="allusion-14">
+          <a class="allusion-img" href="../assets/img/poems/jinling-daxue-yonghuai-allusions/14.jpg" target="_blank" rel="noopener">
+            <img src="../assets/img/poems/jinling-daxue-yonghuai-allusions/14.jpg" alt="《金陵大雪咏怀》用典插画：风雪中并肩而立、身披战袍的古代将士" loading="lazy">
+          </a>
+          <div class="allusion-body">
+            <div class="allusion-line"><span class="allusion-num">14.</span>同袍似铁志昂扬</div>
+            <div class="allusion-source">《诗经·秦风·无衣》</div>
+            <blockquote class="allusion-quote">岂曰无衣？与子同袍。</blockquote>
+            <div class="allusion-meaning">团队同袍，团结似铁，斗志昂扬。</div>
+          </div>
+        </article>
+        <article class="allusion-card" id="allusion-15">
+          <a class="allusion-img" href="../assets/img/poems/jinling-daxue-yonghuai-allusions/15.jpg" target="_blank" rel="noopener">
+            <img src="../assets/img/poems/jinling-daxue-yonghuai-allusions/15.jpg" alt="《金陵大雪咏怀》用典插画：雪窗寒灯下，长剑静置在磨刀石上" loading="lazy">
+          </a>
+          <div class="allusion-body">
+            <div class="allusion-line"><span class="allusion-num">15.</span>十年磨剑来时路</div>
+            <div class="allusion-source">贾岛《剑客》</div>
+            <blockquote class="allusion-quote">十年磨一剑，霜刃未曾试。</blockquote>
+            <div class="allusion-meaning">十年磨剑，回望来时道路。</div>
+          </div>
+        </article>
+        <article class="allusion-card" id="allusion-16">
+          <a class="allusion-img" href="../assets/img/poems/jinling-daxue-yonghuai-allusions/16.jpg" target="_blank" rel="noopener">
+            <img src="../assets/img/poems/jinling-daxue-yonghuai-allusions/16.jpg" alt="《金陵大雪咏怀》用典插画：春深时节万木新绿、山间小径蜿蜒" loading="lazy">
+          </a>
+          <div class="allusion-body">
+            <div class="allusion-line"><span class="allusion-num">16.</span>万木春深岁月长</div>
+            <div class="allusion-source">刘禹锡《酬乐天扬州初逢席上见赠》</div>
+            <blockquote class="allusion-quote">沉舟侧畔千帆过，病树前头万木春。</blockquote>
+            <div class="allusion-meaning">万木逢春，岁月深长，生命更加丰盈。</div>
+          </div>
+        </article>
+        </div>
+      </div>
       <p class="poem-pager"><a class="pub-dl" href="./jiu-long-hu-chen-ke.html">九龙湖晨课 &rarr;</a></p>
     </section>
   </main>
